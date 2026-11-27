@@ -132,9 +132,11 @@
         "tab": "What is new?",
         "groups": [
           {
-            "group": "What's new",
+            "group": "2026",
+            "icon": "calendar",
             "pages": [
-              "whats-new/release-notes"
+              "whats-new/2026/november",
+              "whats-new/2026/october"
             ]
           }
         ]
@@ -186,5 +188,12 @@
       "github": "https://github.com/mintlify",
       "linkedin": "https://linkedin.com/company/mintlify"
     }
-  }
+  },
+  "redirects": [
+    {
+      "source": "/whats-new/release-notes",
+      "destination": "/whats-new/2026/november",
+      "permanent": false
+    }
+  ]
 }

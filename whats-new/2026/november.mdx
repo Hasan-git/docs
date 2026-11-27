@@ -1,0 +1,62 @@
+---
+title: "November 2026"
+sidebarTitle: "November"
+description: "New features, improvements and fixes released in MedRay in November 2026."
+keywords:
+  - "release notes"
+  - "changelog"
+  - "what's new"
+  - "November 2026"
+rss: true
+---
+
+<Warning>
+  Sample content for review. Replace these entries with real releases before publishing.
+</Warning>
+
+<Update label="Nov 11, 2026" tags={["New","Improved","Fixed"]} description="v3.4">
+  ## Faster follow-ups from a condition
+
+  <Badge color="blue" size="sm">New</Badge>
+
+  Add a follow-up directly from the condition it belongs to. The follow-up opens with the condition already linked, so you only fill in the date, purpose and notes.
+
+  <Frame caption="Select + Follow-Up on the condition to start a linked follow-up">
+    <img
+      src="/images/Screenshot2025-07-11203747.png"
+      alt="Condition in the patient profile with the + Follow-Up button"
+    />
+  </Frame>
+
+  <Accordion title="More screenshots" icon="images">
+    <Frame caption="Enter the follow-up date, purpose and notes">
+      <img
+        src="/images/Screenshot2025-07-11203912.png"
+        alt="Follow-up form with date, purpose and notes fields"
+      />
+    </Frame>
+
+    <Frame caption="Each follow-up keeps its SOAP sections, medication and attachments">
+      <img
+        src="/images/Screenshot2025-07-12150459.png"
+        alt="Follow-up details with subjective, objective, assessment, diagnosis, notes, medication and attachment sections"
+      />
+    </Frame>
+  </Accordion>
+
+  <Card title="Add or edit a follow-up" icon="calendar-check" horizontal href="/Patient/Record/Condition/Followup/Addfollowup">
+    Step-by-step guide
+  </Card>
+
+  ## Improved patient search
+
+  <Badge color="green" size="sm">Improved</Badge>
+
+  Search by name, phone number or patient ID from anywhere in MedRay. Results show the patient ID so you can tell similar names apart.
+
+  ## Fixes
+
+  - **Schedule:** Work hours now respect locations in different time zones.
+  - **Contacts:** Phone numbers keep the leading "+" of the country code.
+  - **Settings:** Renamed lookups update everywhere they are used.
+</Update>
