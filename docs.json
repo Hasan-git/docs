@@ -132,11 +132,9 @@
         "tab": "What is new?",
         "groups": [
           {
-            "group": "2026",
-            "icon": "calendar",
+            "group": "What's new",
             "pages": [
-              "whats-new/2026/november",
-              "whats-new/2026/october"
+              "whats-new/index"
             ]
           }
         ]
@@ -192,7 +190,7 @@
   "redirects": [
     {
       "source": "/whats-new/release-notes",
-      "destination": "/whats-new/2026/november",
+      "destination": "/whats-new/index",
       "permanent": false
     }
   ]
