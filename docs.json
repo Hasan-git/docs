@@ -135,7 +135,7 @@
             "group": "2026",
             "icon": "calendar",
             "pages": [
-              "whats-new/2026/november"
+              "whats-new/2026/december"
             ]
           }
         ]
@@ -191,7 +191,7 @@
   "redirects": [
     {
       "source": "/whats-new/release-notes",
-      "destination": "/whats-new/2026/november",
+      "destination": "/whats-new/2026/december",
       "permanent": false
     }
   ]
